@@ -1,0 +1,5 @@
+{
+  "name": "Warrior Time Sign Out",
+  "description": "A dashboard to quickly generate pre-filled Warrior Time request forms for students, sorted by grade level.",
+  "requestFramePermissions": []
+}
